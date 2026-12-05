@@ -1,0 +1,380 @@
+/* Ivory #FFFAF5, pale pink #F9E8EC, rose #8C4056, brown #50362F. */
+
+body {
+    margin: 0;
+    background-color: #FFFAF5;
+    color: #50362F;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+h1, h2, h3, .brand {
+    font-family: "Libre Baskerville", Georgia, serif;
+    font-weight: 400;
+}
+
+h1 {
+    font-size: 40px;
+    line-height: 1.25;
+    margin: 18px 0;
+}
+
+h1 span {
+    color: #8C4056;
+    font-style: italic;
+}
+
+h2, h3 {
+    font-size: 24px;
+    line-height: 1.5;
+    margin: 0 0 18px;
+}
+
+p {
+    margin: 0 0 18px;
+}
+
+a {
+    color: inherit;
+}
+
+.topline {
+    margin: 0;
+    padding: 10px 5%;
+    background-color: #F9E8EC;
+    font-size: 14px;
+    text-align: center;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: #FFFAF5;
+    border-bottom: 1px solid #E8D6D5;
+}
+
+.header-inner, .buttons, #navbar {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.header-inner {
+    justify-content: space-between;
+    padding: 18px 0;
+}
+
+.brand {
+    font-size: 24px;
+    text-decoration: none;
+}
+
+#navbar {
+    width: 100%;
+}
+
+#navbar a {
+    padding: 10px;
+    text-decoration: none;
+}
+
+#navbar a:hover, #navbar .active {
+    background-color: #F9E8EC;
+    color: #8C4056;
+}
+
+#menuButton {
+    display: none;
+    padding: 10px 12px;
+    border: 1px solid #8C4056;
+    background-color: #FFFAF5;
+    color: #8C4056;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+.menu-ready #menuButton {
+    display: block;
+}
+
+.menu-ready #navbar {
+    display: none;
+}
+
+.menu-ready #navbar.open {
+    display: flex;
+}
+
+.hero, .story-inner, .cards {
+    display: grid;
+    gap: 30px;
+}
+
+.hero {
+    align-items: center;
+    padding: 45px 0;
+}
+
+.eyebrow {
+    color: #8C4056;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.intro {
+    max-width: 470px;
+    margin-bottom: 28px;
+}
+
+.hero-image {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 20px;
+    border: 1px solid #8C4056;
+    background-color: #8C4056;
+    color: #FFFFFF;
+    text-align: center;
+    text-decoration: none;
+}
+
+.button:hover {
+    background-color: #653041;
+}
+
+.secondary {
+    background-color: #FFFAF5;
+    color: #8C4056;
+}
+
+.secondary:hover {
+    background-color: #F9E8EC;
+}
+
+.story, .closing {
+    padding: 60px 0;
+    background-color: #F9E8EC;
+}
+
+.work-preview, .page-content {
+    padding: 60px 0;
+}
+
+.cards {
+    margin: 30px 0;
+    gap: 20px;
+}
+
+.card {
+    padding: 28px;
+    border: 1px solid #E8D6D5;
+    background-color: #FFFFFF;
+}
+
+.card:hover {
+    background-color: #FCF2F4;
+}
+
+.card p {
+    margin-bottom: 0;
+}
+
+.text-link {
+    color: #8C4056;
+}
+
+.closing, footer {
+    text-align: center;
+}
+
+footer {
+    padding: 35px 5%;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+.page-intro {
+    max-width: 650px;
+}
+
+@media (min-width: 760px) {
+    .menu-ready #menuButton {
+        display: none;
+    }
+
+    #navbar, .menu-ready #navbar {
+        display: flex;
+        width: auto;
+    }
+
+    h1 {
+        font-size: 46px;
+    }
+
+    .hero {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 50px;
+        padding: 60px 0;
+    }
+
+    .story-inner {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+        gap: 60px;
+    }
+
+    .cards {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}/* Work page: keep the original proportions of each design. */
+
+.work-intro {
+    padding: 55px 0 35px;
+}
+
+.work-section {
+    padding: 25px 0 45px;
+}
+
+.work-background {
+    padding: 55px 0;
+    background-color: #FCF2F4;
+}
+
+.work-item {
+    padding: 24px;
+    margin: 28px 0;
+    border: 1px solid #E8D6D5;
+    background-color: #FFFFFF;
+}
+
+.work-feature, .sample-pair, .planner-grid {
+    display: grid;
+    gap: 28px;
+}
+
+.work-feature {
+    align-items: center;
+}
+
+.work-media img, .work-media video {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    margin: 0 auto;
+}
+
+.work-media a {
+    display: block;
+}
+
+.sample-picture {
+    margin: 0 0 28px;
+}
+
+.sample-pair .work-item {
+    margin: 0;
+}
+
+.planner-grid {
+    margin: 28px 0;
+}
+
+.planner-grid img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.planner-grid p {
+    margin: 10px 0 0;
+    text-align: center;
+}
+
+@media (min-width: 600px) {
+    .planner-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 760px) {
+    .work-feature, .sample-pair {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .sample-picture {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 540px;
+    }
+}
+
+@media (min-width: 1000px) {
+    .planner-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}/* Contact page */
+
+.contact-intro {
+    padding: 55px 0 40px;
+}
+
+.founder-grid, .contact-grid {
+    display: grid;
+    gap: 28px;
+}
+
+.founder-note {
+    max-width: 320px;
+    color: #8C4056;
+    font-style: italic;
+}
+
+.contact-section {
+    padding: 60px 0;
+}
+
+.contact-grid {
+    margin: 30px 0 0;
+}
+
+.contact-box {
+    padding: 24px;
+    border: 1px solid #E8D6D5;
+    background-color: #FFFFFF;
+}
+
+.contact-box:hover {
+    background-color: #FCF2F4;
+}
+
+.contact-detail {
+    color: #8C4056;
+}
+
+@media (min-width: 760px) {
+    .founder-grid {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+        gap: 60px;
+    }
+
+    .contact-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
